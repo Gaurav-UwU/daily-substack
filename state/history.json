@@ -912,5 +912,16 @@
       "https://ec.europa.eu/info/law/browse/ai"
     ],
     "published": false
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Truss Gives AI Agents a Language, and That’s a Product Moat",
+    "topic": "Why a New Programming Language for AI Agents Could Be Your Next Product Moat",
+    "urls": [
+      "https://github.com/finiteloop/truss",
+      "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    ],
+    "published": false
   }
 ]
