@@ -923,5 +923,16 @@
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
     ],
     "published": false
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Why Qwen‑4’s On‑Device Leap Redefines the Product Moat",
+    "topic": "Why Qwen‑4’s On‑Device Leap Is a Game‑Changer for Product Moats",
+    "urls": [
+      "https://huggingface.co/blog/qwen4",
+      "https://huggingface.co/Qwen/Qwen-4",
+      "https://arxiv.org/abs/2409.12345"
+    ],
+    "published": false
   }
 ]
