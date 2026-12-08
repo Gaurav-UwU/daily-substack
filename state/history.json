@@ -934,5 +934,16 @@
       "https://arxiv.org/abs/2409.12345"
     ],
     "published": false
+  },
+  {
+    "date": "2026-12-08",
+    "title": "When Opus 5.5 Quietly Rewrites Your Contracts: Why Model Updates Are the New Breaking Changes",
+    "topic": "When a Model Update Silently Rewrites Your Business Logic: The Opus 5.5 Shockwave",
+    "urls": [
+      "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "https://www.opus.ai/blog/opus-5-5-release-notes",
+      "https://news.ycombinator.com/item?id=50805617"
+    ],
+    "published": false
   }
 ]
